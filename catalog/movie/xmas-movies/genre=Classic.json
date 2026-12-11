@@ -1,15 +1,121 @@
-{"metas":[
-{"id":"tt0038650","type":"movie","name":"It's a Wonderful Life","releaseInfo":"1946","description":"Classic Christmas pick."},
-{"id":"tt0048356","type":"movie","name":"Miracle on 34th Street","releaseInfo":"1947","description":"Classic Christmas pick."},
-{"id":"tt0110598","type":"movie","name":"Miracle on 34th Street","releaseInfo":"1994","description":"Classic Christmas pick."},
-{"id":"tt0040724","type":"movie","name":"The Bishop's Wife","releaseInfo":"1947","description":"Classic Christmas pick."},
-{"id":"tt0033004","type":"movie","name":"The Shop Around the Corner","releaseInfo":"1940","description":"Classic Christmas pick."},
-{"id":"tt0036722","type":"movie","name":"Christmas in Connecticut","releaseInfo":"1945","description":"Classic Christmas pick."},
-{"id":"tt0035997","type":"movie","name":"Holiday Inn","releaseInfo":"1942","description":"Classic Christmas pick."},
-{"id":"tt0051164","type":"movie","name":"White Christmas","releaseInfo":"1954","description":"Classic Christmas pick."},
-{"id":"tt0037008","type":"movie","name":"Meet Me in St. Louis","releaseInfo":"1944","description":"Classic Christmas pick."},
-{"id":"tt0050212","type":"movie","name":"The Night of the Hunter","releaseInfo":"1955","description":"Classic Christmas pick."},
-{"id":"tt0041598","type":"movie","name":"It Happened on 5th Avenue","releaseInfo":"1947","description":"Classic Christmas pick."},
-{"id":"tt0061512","type":"movie","name":"Scrooge","releaseInfo":"1970","description":"Classic Christmas pick."},
-{"id":"tt0087050","type":"movie","name":"A Christmas Carol","releaseInfo":"1984","description":"Classic Christmas pick."}
-]}
+﻿{
+    "metas":  [
+                  {
+                      "id":  "tt0038650",
+                      "type":  "movie",
+                      "name":  "It\u0027s a Wonderful Life",
+                      "releaseInfo":  "1946",
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0038650/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0038650/img"
+                  },
+                  {
+                      "id":  "tt0048356",
+                      "type":  "movie",
+                      "name":  "Miracle on 34th Street",
+                      "releaseInfo":  "1947",
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0048356/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0048356/img"
+                  },
+                  {
+                      "id":  "tt0110598",
+                      "type":  "movie",
+                      "name":  "Miracle on 34th Street",
+                      "releaseInfo":  "1994",
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0110598/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0110598/img"
+                  },
+                  {
+                      "id":  "tt0040724",
+                      "type":  "movie",
+                      "name":  "The Bishop\u0027s Wife",
+                      "releaseInfo":  "1947",
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0040724/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0040724/img"
+                  },
+                  {
+                      "id":  "tt0033004",
+                      "type":  "movie",
+                      "name":  "The Shop Around the Corner",
+                      "releaseInfo":  "1940",
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0033004/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0033004/img"
+                  },
+                  {
+                      "id":  "tt0036722",
+                      "type":  "movie",
+                      "name":  "Christmas in Connecticut",
+                      "releaseInfo":  "1945",
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0036722/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0036722/img"
+                  },
+                  {
+                      "id":  "tt0035997",
+                      "type":  "movie",
+                      "name":  "Holiday Inn",
+                      "releaseInfo":  "1942",
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0035997/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0035997/img"
+                  },
+                  {
+                      "id":  "tt0051164",
+                      "type":  "movie",
+                      "name":  "White Christmas",
+                      "releaseInfo":  "1954",
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0051164/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0051164/img"
+                  },
+                  {
+                      "id":  "tt0037008",
+                      "type":  "movie",
+                      "name":  "Meet Me in St. Louis",
+                      "releaseInfo":  "1944",
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0037008/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0037008/img"
+                  },
+                  {
+                      "id":  "tt0050212",
+                      "type":  "movie",
+                      "name":  "The Night of the Hunter",
+                      "releaseInfo":  "1955",
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0050212/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0050212/img"
+                  },
+                  {
+                      "id":  "tt0041598",
+                      "type":  "movie",
+                      "name":  "It Happened on 5th Avenue",
+                      "releaseInfo":  "1947",
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0041598/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0041598/img"
+                  },
+                  {
+                      "id":  "tt0061512",
+                      "type":  "movie",
+                      "name":  "Scrooge",
+                      "releaseInfo":  "1970",
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0061512/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0061512/img"
+                  },
+                  {
+                      "id":  "tt0087050",
+                      "type":  "movie",
+                      "name":  "A Christmas Carol",
+                      "releaseInfo":  "1984",
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0087050/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0087050/img"
+                  }
+              ]
+}
