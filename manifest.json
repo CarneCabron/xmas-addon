@@ -1,0 +1,25 @@
+{
+ "id": "brian.xmas.catalog",
+ "version": "1.0.0",
+ "name": "Xmas Catalog",
+ "description": "Curated Christmas movies & series.",
+ "resources": ["catalog"],
+ "types": ["movie", "series"],
+ "idPrefixes": ["tt"],
+ "catalogs": [
+  {
+   "id": "xmas-movies",
+   "type": "movie",
+   "name": "Christmas Movies",
+   "extra": [{"name": "genre", "options": ["Classic", "Family", "Comedy", "Modern", "Animated", "Dark"]}],
+   "extraSupported": ["genre"]
+  },
+  {
+   "id": "xmas-series",
+   "type": "series",
+   "name": "Christmas Series",
+   "extraSupported": []
+  }
+ ],
+ "behaviorHints": {"configurable": false}
+}
