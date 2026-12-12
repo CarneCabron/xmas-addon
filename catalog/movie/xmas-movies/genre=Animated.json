@@ -5,6 +5,7 @@
                       "type":  "movie",
                       "name":  "The Nightmare Before Christmas",
                       "releaseInfo":  "1993",
+                      "imdbRating":  6.8,
                       "description":  "Animated Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0107688/img",
                       "background":  "https://live.metahub.space/background/medium/tt0107688/img"
@@ -14,6 +15,7 @@
                       "type":  "movie",
                       "name":  "The Polar Express",
                       "releaseInfo":  "2004",
+                      "imdbRating":  7.7,
                       "description":  "Animated Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0338348/img",
                       "background":  "https://live.metahub.space/background/medium/tt0338348/img"
@@ -23,6 +25,7 @@
                       "type":  "movie",
                       "name":  "A Christmas Carol",
                       "releaseInfo":  "2009",
+                      "imdbRating":  7.9,
                       "description":  "Animated Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt1067106/img",
                       "background":  "https://live.metahub.space/background/medium/tt1067106/img"
@@ -32,6 +35,7 @@
                       "type":  "movie",
                       "name":  "Rise of the Guardians",
                       "releaseInfo":  "2012",
+                      "imdbRating":  6.8,
                       "description":  "Animated Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt1446192/img",
                       "background":  "https://live.metahub.space/background/medium/tt1446192/img"
@@ -41,6 +45,7 @@
                       "type":  "movie",
                       "name":  "Klaus",
                       "releaseInfo":  "2019",
+                      "imdbRating":  8.3,
                       "description":  "Animated Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt4729430/img",
                       "background":  "https://live.metahub.space/background/medium/tt4729430/img"
@@ -50,6 +55,7 @@
                       "type":  "movie",
                       "name":  "A Charlie Brown Christmas",
                       "releaseInfo":  "1965",
+                      "imdbRating":  7.4,
                       "description":  "Animated Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0059026/img",
                       "background":  "https://live.metahub.space/background/medium/tt0059026/img"
@@ -59,6 +65,7 @@
                       "type":  "movie",
                       "name":  "Rudolph the Red-Nosed Reindeer",
                       "releaseInfo":  "1964",
+                      "imdbRating":  6.7,
                       "description":  "Animated Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0058536/img",
                       "background":  "https://live.metahub.space/background/medium/tt0058536/img"
@@ -68,6 +75,7 @@
                       "type":  "movie",
                       "name":  "Frosty the Snowman",
                       "releaseInfo":  "1969",
+                      "imdbRating":  7.5,
                       "description":  "Animated Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0064349/img",
                       "background":  "https://live.metahub.space/background/medium/tt0064349/img"
@@ -77,6 +85,7 @@
                       "type":  "movie",
                       "name":  "Santa Claus Is Comin\u0027 to Town",
                       "releaseInfo":  "1970",
+                      "imdbRating":  7.2,
                       "description":  "Animated Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0066327/img",
                       "background":  "https://live.metahub.space/background/medium/tt0066327/img"
@@ -86,6 +95,7 @@
                       "type":  "movie",
                       "name":  "The Little Drummer Boy",
                       "releaseInfo":  "1968",
+                      "imdbRating":  7.3,
                       "description":  "Animated Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0063230/img",
                       "background":  "https://live.metahub.space/background/medium/tt0063230/img"
@@ -95,9 +105,80 @@
                       "type":  "movie",
                       "name":  "How the Grinch Stole Christmas!",
                       "releaseInfo":  "1966",
+                      "imdbRating":  7.7,
                       "description":  "Animated Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0060345/img",
                       "background":  "https://live.metahub.space/background/medium/tt0060345/img"
+                  },
+                  {
+                      "id":  "tt0137201",
+                      "type":  "movie",
+                      "name":  "Rudolph the Red-Nosed Reindeer: The Movie",
+                      "releaseInfo":  "1998",
+                      "imdbRating":  6.5,
+                      "description":  "Animated Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0137201/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0137201/img"
+                  },
+                  {
+                      "id":  "tt0073640",
+                      "type":  "movie",
+                      "name":  "Rudolph\u0027s Shiny New Year",
+                      "releaseInfo":  "1976",
+                      "imdbRating":  6.5,
+                      "description":  "Animated Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0073640/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0073640/img"
+                  },
+                  {
+                      "id":  "tt0079828",
+                      "type":  "movie",
+                      "name":  "Rudolph and Frosty\u0027s Christmas in July",
+                      "releaseInfo":  "1979",
+                      "imdbRating":  6.5,
+                      "description":  "Animated Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0079828/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0079828/img"
+                  },
+                  {
+                      "id":  "tt1430607",
+                      "type":  "movie",
+                      "name":  "Arthur Christmas",
+                      "releaseInfo":  "2011",
+                      "imdbRating":  6.5,
+                      "description":  "Animated Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt1430607/img",
+                      "background":  "https://live.metahub.space/background/medium/tt1430607/img"
+                  },
+                  {
+                      "id":  "tt13912120",
+                      "type":  "movie",
+                      "name":  "VeggieTales: The Little Drummer Boy!",
+                      "releaseInfo":  "2012",
+                      "imdbRating":  6.5,
+                      "description":  "Animated Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt13912120/img",
+                      "background":  "https://live.metahub.space/background/medium/tt13912120/img"
+                  },
+                  {
+                      "id":  "tt15202190",
+                      "type":  "movie",
+                      "name":  "Fun DMC Presents: The Little Drummer Boy",
+                      "releaseInfo":  "2020",
+                      "imdbRating":  6,
+                      "description":  "Animated Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt15202190/img",
+                      "background":  "https://live.metahub.space/background/medium/tt15202190/img"
+                  },
+                  {
+                      "id":  "tt12628992",
+                      "type":  "movie",
+                      "name":  "Frosty the Snowman",
+                      "releaseInfo":  "2009",
+                      "imdbRating":  6.5,
+                      "description":  "Animated Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt12628992/img",
+                      "background":  "https://live.metahub.space/background/medium/tt12628992/img"
                   }
               ]
 }

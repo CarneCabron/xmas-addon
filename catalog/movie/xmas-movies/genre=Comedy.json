@@ -5,6 +5,7 @@
                       "type":  "movie",
                       "name":  "Elf",
                       "releaseInfo":  "2003",
+                      "imdbRating":  6.9,
                       "description":  "Comedy Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0319343/img",
                       "background":  "https://live.metahub.space/background/medium/tt0319343/img"
@@ -14,6 +15,7 @@
                       "type":  "movie",
                       "name":  "Die Hard",
                       "releaseInfo":  "1988",
+                      "imdbRating":  8.2,
                       "description":  "Comedy Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0095016/img",
                       "background":  "https://live.metahub.space/background/medium/tt0095016/img"
@@ -23,6 +25,7 @@
                       "type":  "movie",
                       "name":  "A Christmas Story",
                       "releaseInfo":  "1983",
+                      "imdbRating":  6.4,
                       "description":  "Comedy Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0085334/img",
                       "background":  "https://live.metahub.space/background/medium/tt0085334/img"
@@ -32,6 +35,7 @@
                       "type":  "movie",
                       "name":  "National Lampoon\u0027s Christmas Vacation",
                       "releaseInfo":  "1989",
+                      "imdbRating":  7.9,
                       "description":  "Comedy Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0097958/img",
                       "background":  "https://live.metahub.space/background/medium/tt0097958/img"
@@ -41,6 +45,7 @@
                       "type":  "movie",
                       "name":  "Scrooged",
                       "releaseInfo":  "1988",
+                      "imdbRating":  8.1,
                       "description":  "Comedy Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0096061/img",
                       "background":  "https://live.metahub.space/background/medium/tt0096061/img"
@@ -50,6 +55,7 @@
                       "type":  "movie",
                       "name":  "Jingle All the Way",
                       "releaseInfo":  "1996",
+                      "imdbRating":  7.6,
                       "description":  "Comedy Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0116705/img",
                       "background":  "https://live.metahub.space/background/medium/tt0116705/img"
@@ -59,6 +65,7 @@
                       "type":  "movie",
                       "name":  "Christmas with the Kranks",
                       "releaseInfo":  "2004",
+                      "imdbRating":  7.3,
                       "description":  "Comedy Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0388419/img",
                       "background":  "https://live.metahub.space/background/medium/tt0388419/img"
@@ -68,6 +75,7 @@
                       "type":  "movie",
                       "name":  "Four Christmases",
                       "releaseInfo":  "2008",
+                      "imdbRating":  6.4,
                       "description":  "Comedy Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0369436/img",
                       "background":  "https://live.metahub.space/background/medium/tt0369436/img"
@@ -77,6 +85,7 @@
                       "type":  "movie",
                       "name":  "Fred Claus",
                       "releaseInfo":  "2007",
+                      "imdbRating":  6.7,
                       "description":  "Comedy Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0486583/img",
                       "background":  "https://live.metahub.space/background/medium/tt0486583/img"
@@ -86,9 +95,530 @@
                       "type":  "movie",
                       "name":  "Deck the Halls",
                       "releaseInfo":  "2006",
+                      "imdbRating":  6.6,
                       "description":  "Comedy Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0790604/img",
                       "background":  "https://live.metahub.space/background/medium/tt0790604/img"
+                  },
+                  {
+                      "id":  "tt0200245",
+                      "type":  "movie",
+                      "name":  "Christmas Vacation 2000",
+                      "releaseInfo":  "1999",
+                      "imdbRating":  6.2,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0200245/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0200245/img"
+                  },
+                  {
+                      "id":  "tt0367623",
+                      "type":  "movie",
+                      "name":  "Christmas Vacation 2: Cousin Eddie\u0027s Island Adventure",
+                      "releaseInfo":  "2003",
+                      "imdbRating":  5.8,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0367623/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0367623/img"
+                  },
+                  {
+                      "id":  "tt17220704",
+                      "type":  "movie",
+                      "name":  "A Christmas Story Christmas",
+                      "releaseInfo":  "2022",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt17220704/img",
+                      "background":  "https://live.metahub.space/background/medium/tt17220704/img"
+                  },
+                  {
+                      "id":  "tt29010529",
+                      "type":  "movie",
+                      "name":  "Stargate: A Christmas Story",
+                      "releaseInfo":  "2025",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt29010529/img",
+                      "background":  "https://live.metahub.space/background/medium/tt29010529/img"
+                  },
+                  {
+                      "id":  "tt0483361",
+                      "type":  "movie",
+                      "name":  "Deck the Halls",
+                      "releaseInfo":  "2005",
+                      "imdbRating":  6.2,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0483361/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0483361/img"
+                  },
+                  {
+                      "id":  "tt1942839",
+                      "type":  "movie",
+                      "name":  "Deck the Halls",
+                      "releaseInfo":  "2011",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt1942839/img",
+                      "background":  "https://live.metahub.space/background/medium/tt1942839/img"
+                  },
+                  {
+                      "id":  "tt1015978",
+                      "type":  "movie",
+                      "name":  "Deck the Halls",
+                      "releaseInfo":  "1994",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt1015978/img",
+                      "background":  "https://live.metahub.space/background/medium/tt1015978/img"
+                  },
+                  {
+                      "id":  "tt34355959",
+                      "type":  "movie",
+                      "name":  "Deck the Halls on Cherry Lane",
+                      "releaseInfo":  "2024",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt34355959/img",
+                      "background":  "https://live.metahub.space/background/medium/tt34355959/img"
+                  },
+                  {
+                      "id":  "tt0450827",
+                      "type":  "movie",
+                      "name":  "A Christmas Tale",
+                      "releaseInfo":  "2005",
+                      "imdbRating":  6.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0450827/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0450827/img"
+                  },
+                  {
+                      "id":  "tt7642558",
+                      "type":  "movie",
+                      "name":  "Four Christmases and a Wedding",
+                      "releaseInfo":  "2017",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt7642558/img",
+                      "background":  "https://live.metahub.space/background/medium/tt7642558/img"
+                  },
+                  {
+                      "id":  "tt0993789",
+                      "type":  "movie",
+                      "name":  "A Christmas Tale",
+                      "releaseInfo":  "2008",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0993789/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0993789/img"
+                  },
+                  {
+                      "id":  "tt14163772",
+                      "type":  "movie",
+                      "name":  "A Christmas Tale",
+                      "releaseInfo":  "2021",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt14163772/img",
+                      "background":  "https://live.metahub.space/background/medium/tt14163772/img"
+                  },
+                  {
+                      "id":  "tt0496411",
+                      "type":  "movie",
+                      "name":  "A Merry Little Christmas",
+                      "releaseInfo":  "2006",
+                      "imdbRating":  6.3,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0496411/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0496411/img"
+                  },
+                  {
+                      "id":  "tt10414736",
+                      "type":  "movie",
+                      "name":  "A Merry Little Christmas",
+                      "releaseInfo":  "2018",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt10414736/img",
+                      "background":  "https://live.metahub.space/background/medium/tt10414736/img"
+                  },
+                  {
+                      "id":  "tt10433222",
+                      "type":  "movie",
+                      "name":  "A Merry Christmas Match",
+                      "releaseInfo":  "2019",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt10433222/img",
+                      "background":  "https://live.metahub.space/background/medium/tt10433222/img"
+                  },
+                  {
+                      "id":  "tt0295473",
+                      "type":  "movie",
+                      "name":  "Merry Christmas",
+                      "releaseInfo":  "2001",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0295473/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0295473/img"
+                  },
+                  {
+                      "id":  "tt15392282",
+                      "type":  "movie",
+                      "name":  "Merry Christmas",
+                      "releaseInfo":  "2024",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt15392282/img",
+                      "background":  "https://live.metahub.space/background/medium/tt15392282/img"
+                  },
+                  {
+                      "id":  "tt19499670",
+                      "type":  "movie",
+                      "name":  "Merry Christmas Aubrey Flint",
+                      "releaseInfo":  "2026",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt19499670/img",
+                      "background":  "https://live.metahub.space/background/medium/tt19499670/img"
+                  },
+                  {
+                      "id":  "tt37263154",
+                      "type":  "movie",
+                      "name":  "Merry Christmas, Ted Cooper!",
+                      "releaseInfo":  "2025",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt37263154/img",
+                      "background":  "https://live.metahub.space/background/medium/tt37263154/img"
+                  },
+                  {
+                      "id":  "tt14298896",
+                      "type":  "movie",
+                      "name":  "Operation White Christmas",
+                      "releaseInfo":  "2023",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt14298896/img",
+                      "background":  "https://live.metahub.space/background/medium/tt14298896/img"
+                  },
+                  {
+                      "id":  "tt9274824",
+                      "type":  "movie",
+                      "name":  "A Snow White Christmas",
+                      "releaseInfo":  "2018",
+                      "imdbRating":  6.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt9274824/img",
+                      "background":  "https://live.metahub.space/background/medium/tt9274824/img"
+                  },
+                  {
+                      "id":  "tt0241966",
+                      "type":  "movie",
+                      "name":  "A Snow White Christmas",
+                      "releaseInfo":  "1980",
+                      "imdbRating":  7,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0241966/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0241966/img"
+                  },
+                  {
+                      "id":  "tt3688406",
+                      "type":  "movie",
+                      "name":  "A Christmas Horror Story",
+                      "releaseInfo":  "2015",
+                      "imdbRating":  6.2,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt3688406/img",
+                      "background":  "https://live.metahub.space/background/medium/tt3688406/img"
+                  },
+                  {
+                      "id":  "tt13103340",
+                      "type":  "movie",
+                      "name":  "Father Christmas Is Back",
+                      "releaseInfo":  "2021",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt13103340/img",
+                      "background":  "https://live.metahub.space/background/medium/tt13103340/img"
+                  },
+                  {
+                      "id":  "tt8022676",
+                      "type":  "movie",
+                      "name":  "Marrying Father Christmas",
+                      "releaseInfo":  "2018",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt8022676/img",
+                      "background":  "https://live.metahub.space/background/medium/tt8022676/img"
+                  },
+                  {
+                      "id":  "tt6958760",
+                      "type":  "movie",
+                      "name":  "Engaging Father Christmas",
+                      "releaseInfo":  "2017",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt6958760/img",
+                      "background":  "https://live.metahub.space/background/medium/tt6958760/img"
+                  },
+                  {
+                      "id":  "tt6245488",
+                      "type":  "movie",
+                      "name":  "Finding Father Christmas",
+                      "releaseInfo":  "2016",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt6245488/img",
+                      "background":  "https://live.metahub.space/background/medium/tt6245488/img"
+                  },
+                  {
+                      "id":  "tt39255626",
+                      "type":  "movie",
+                      "name":  "Finding Father Christmas",
+                      "releaseInfo":  "2025",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt39255626/img",
+                      "background":  "https://live.metahub.space/background/medium/tt39255626/img"
+                  },
+                  {
+                      "id":  "tt0211508",
+                      "type":  "movie",
+                      "name":  "Meet Me in St. Louis",
+                      "releaseInfo":  "1959",
+                      "imdbRating":  7,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0211508/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0211508/img"
+                  },
+                  {
+                      "id":  "tt0250584",
+                      "type":  "movie",
+                      "name":  "Meet Me in St. Louis",
+                      "releaseInfo":  "1966",
+                      "imdbRating":  7.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0250584/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0250584/img"
+                  },
+                  {
+                      "id":  "tt0131333",
+                      "type":  "movie",
+                      "name":  "It Happened on the 36 Candles",
+                      "releaseInfo":  "1957",
+                      "imdbRating":  7.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0131333/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0131333/img"
+                  },
+                  {
+                      "id":  "tt0109524",
+                      "type":  "movie",
+                      "name":  "It\u0027s a Wonderful Life",
+                      "releaseInfo":  "1994",
+                      "imdbRating":  7.9,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0109524/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0109524/img"
+                  },
+                  {
+                      "id":  "tt0934964",
+                      "type":  "movie",
+                      "name":  "It\u0027s a Wonderful Life",
+                      "releaseInfo":  "2007",
+                      "imdbRating":  7.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0934964/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0934964/img"
+                  },
+                  {
+                      "id":  "tt39197235",
+                      "type":  "movie",
+                      "name":  "It\u0027s a Wonderful Life",
+                      "releaseInfo":  "2025",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt39197235/img",
+                      "background":  "https://live.metahub.space/background/medium/tt39197235/img"
+                  },
+                  {
+                      "id":  "tt38353730",
+                      "type":  "movie",
+                      "name":  "A Keller Christmas Vacation",
+                      "releaseInfo":  "2025",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt38353730/img",
+                      "background":  "https://live.metahub.space/background/medium/tt38353730/img"
+                  },
+                  {
+                      "id":  "tt22168286",
+                      "type":  "movie",
+                      "name":  "Amityville Christmas Vacation",
+                      "releaseInfo":  "2022",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt22168286/img",
+                      "background":  "https://live.metahub.space/background/medium/tt22168286/img"
+                  },
+                  {
+                      "id":  "tt27446495",
+                      "type":  "movie",
+                      "name":  "Your Christmas or Mine 2",
+                      "releaseInfo":  "2023",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt27446495/img",
+                      "background":  "https://live.metahub.space/background/medium/tt27446495/img"
+                  },
+                  {
+                      "id":  "tt15010346",
+                      "type":  "movie",
+                      "name":  "Christmas on 5th Avenue",
+                      "releaseInfo":  "2021",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt15010346/img",
+                      "background":  "https://live.metahub.space/background/medium/tt15010346/img"
+                  },
+                  {
+                      "id":  "tt9101692",
+                      "type":  "movie",
+                      "name":  "Christmas Around the Corner",
+                      "releaseInfo":  "2018",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt9101692/img",
+                      "background":  "https://live.metahub.space/background/medium/tt9101692/img"
+                  },
+                  {
+                      "id":  "tt13381368",
+                      "type":  "movie",
+                      "name":  "Christmas with the Darlings",
+                      "releaseInfo":  "2020",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt13381368/img",
+                      "background":  "https://live.metahub.space/background/medium/tt13381368/img"
+                  },
+                  {
+                      "id":  "tt17542540",
+                      "type":  "movie",
+                      "name":  "Christmas with the Campbells",
+                      "releaseInfo":  "2022",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt17542540/img",
+                      "background":  "https://live.metahub.space/background/medium/tt17542540/img"
+                  },
+                  {
+                      "id":  "tt27373349",
+                      "type":  "movie",
+                      "name":  "Christmas with the Knightlys",
+                      "releaseInfo":  "2023",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt27373349/img",
+                      "background":  "https://live.metahub.space/background/medium/tt27373349/img"
+                  },
+                  {
+                      "id":  "tt32730893",
+                      "type":  "movie",
+                      "name":  "Christmas with the Singhs",
+                      "releaseInfo":  "2024",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt32730893/img",
+                      "background":  "https://live.metahub.space/background/medium/tt32730893/img"
+                  },
+                  {
+                      "id":  "tt14096946",
+                      "type":  "movie",
+                      "name":  "The Creeps of Christmas",
+                      "releaseInfo":  "2025",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt14096946/img",
+                      "background":  "https://live.metahub.space/background/medium/tt14096946/img"
+                  },
+                  {
+                      "id":  "tt34368845",
+                      "type":  "movie",
+                      "name":  "Ellie and the Christmas Creep",
+                      "releaseInfo":  "2025",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt34368845/img",
+                      "background":  "https://live.metahub.space/background/medium/tt34368845/img"
+                  },
+                  {
+                      "id":  "tt28527613",
+                      "type":  "movie",
+                      "name":  "Elf Me",
+                      "releaseInfo":  "2023",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt28527613/img",
+                      "background":  "https://live.metahub.space/background/medium/tt28527613/img"
+                  },
+                  {
+                      "id":  "tt33995939",
+                      "type":  "movie",
+                      "name":  "Sleigh",
+                      "releaseInfo":  "2025",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt33995939/img",
+                      "background":  "https://live.metahub.space/background/medium/tt33995939/img"
+                  },
+                  {
+                      "id":  "tt0387301",
+                      "type":  "movie",
+                      "name":  "I Want a Dog for Christmas, Charlie Brown",
+                      "releaseInfo":  "2003",
+                      "imdbRating":  6.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0387301/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0387301/img"
+                  },
+                  {
+                      "id":  "tt0305796",
+                      "type":  "movie",
+                      "name":  "The Making of \u0027A\u0027 Charlie Brown Christmas",
+                      "releaseInfo":  "2001",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0305796/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0305796/img"
+                  },
+                  {
+                      "id":  "tt4573516",
+                      "type":  "movie",
+                      "name":  "Sleight",
+                      "releaseInfo":  "2016",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt4573516/img",
+                      "background":  "https://live.metahub.space/background/medium/tt4573516/img"
+                  },
+                  {
+                      "id":  "tt6349282",
+                      "type":  "movie",
+                      "name":  "Sleigh Bells Ring",
+                      "releaseInfo":  "2016",
+                      "imdbRating":  6,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt6349282/img",
+                      "background":  "https://live.metahub.space/background/medium/tt6349282/img"
+                  },
+                  {
+                      "id":  "tt38948528",
+                      "type":  "movie",
+                      "name":  "Sleighed by the Spirits",
+                      "releaseInfo":  "2025",
+                      "imdbRating":  5.5,
+                      "description":  "Comedy Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt38948528/img",
+                      "background":  "https://live.metahub.space/background/medium/tt38948528/img"
                   }
               ]
 }

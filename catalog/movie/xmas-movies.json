@@ -2,489 +2,1425 @@
     "metas":  [
                   {
                       "id":  "tt0038650",
-                      "type":  "movie",
                       "name":  "It\u0027s a Wonderful Life",
+                      "imdbRating":  9.1,
                       "releaseInfo":  "1946",
+                      "type":  "movie",
                       "description":  "Classic Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0038650/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0038650/img"
+                      "genre":  "Classic"
                   },
                   {
                       "id":  "tt0039628",
-                      "type":  "movie",
                       "name":  "Miracle on 34th Street",
+                      "imdbRating":  8,
                       "releaseInfo":  "1947",
+                      "type":  "movie",
                       "description":  "Classic Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0039628/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0039628/img"
+                      "genre":  "Classic"
                   },
                   {
                       "id":  "tt0110527",
-                      "type":  "movie",
                       "name":  "Miracle on 34th Street",
+                      "imdbRating":  7.5,
                       "releaseInfo":  "1994",
+                      "type":  "movie",
                       "description":  "Classic Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0110527/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0110527/img"
+                      "genre":  "Classic"
                   },
                   {
                       "id":  "tt0039190",
-                      "type":  "movie",
                       "name":  "The Bishop\u0027s Wife",
+                      "imdbRating":  7.4,
                       "releaseInfo":  "1947",
+                      "type":  "movie",
                       "description":  "Classic Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0039190/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0039190/img"
+                      "genre":  "Classic"
                   },
                   {
                       "id":  "tt0033045",
-                      "type":  "movie",
                       "name":  "The Shop Around the Corner",
+                      "imdbRating":  7.2,
                       "releaseInfo":  "1940",
+                      "type":  "movie",
                       "description":  "Classic Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0033045/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0033045/img"
+                      "genre":  "Classic"
                   },
                   {
                       "id":  "tt0037595",
-                      "type":  "movie",
                       "name":  "Christmas in Connecticut",
+                      "imdbRating":  7.6,
                       "releaseInfo":  "1945",
+                      "type":  "movie",
                       "description":  "Classic Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0037595/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0037595/img"
+                      "genre":  "Classic"
                   },
                   {
                       "id":  "tt0034862",
-                      "type":  "movie",
                       "name":  "Holiday Inn",
+                      "imdbRating":  7.4,
                       "releaseInfo":  "1942",
+                      "type":  "movie",
                       "description":  "Classic Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0034862/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0034862/img"
+                      "genre":  "Classic"
                   },
                   {
                       "id":  "tt0047673",
-                      "type":  "movie",
                       "name":  "White Christmas",
+                      "imdbRating":  8,
                       "releaseInfo":  "1954",
+                      "type":  "movie",
                       "description":  "Classic Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0047673/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0047673/img"
+                      "genre":  "Classic"
                   },
                   {
                       "id":  "tt0037059",
-                      "type":  "movie",
                       "name":  "Meet Me in St. Louis",
+                      "imdbRating":  8.6,
                       "releaseInfo":  "1944",
+                      "type":  "movie",
                       "description":  "Classic Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0037059/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0037059/img"
+                      "genre":  "Classic"
                   },
                   {
                       "id":  "tt0048424",
-                      "type":  "movie",
                       "name":  "The Night of the Hunter",
+                      "imdbRating":  8.4,
                       "releaseInfo":  "1955",
+                      "type":  "movie",
                       "description":  "Classic Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0048424/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0048424/img"
+                      "genre":  "Classic"
                   },
                   {
                       "id":  "tt0039502",
-                      "type":  "movie",
                       "name":  "It Happened on Fifth Avenue",
+                      "imdbRating":  8,
                       "releaseInfo":  "1947",
+                      "type":  "movie",
                       "description":  "Classic Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0039502/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0039502/img"
+                      "genre":  "Classic"
                   },
                   {
                       "id":  "tt0066344",
-                      "type":  "movie",
                       "name":  "Scrooge",
+                      "imdbRating":  7.9,
                       "releaseInfo":  "1970",
+                      "type":  "movie",
                       "description":  "Classic Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0066344/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0066344/img"
+                      "genre":  "Classic"
                   },
                   {
                       "id":  "tt0087056",
-                      "type":  "movie",
                       "name":  "A Christmas Carol",
+                      "imdbRating":  8.1,
                       "releaseInfo":  "1984",
+                      "type":  "movie",
                       "description":  "Classic Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0087056/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0087056/img"
+                      "genre":  "Classic"
+                  },
+                  {
+                      "id":  "tt0044008",
+                      "name":  "A Christmas Carol",
+                      "imdbRating":  8,
+                      "releaseInfo":  "1951",
+                      "type":  "movie",
+                      "description":  "Classic Christmas pick.",
+                      "genre":  "Classic"
+                  },
+                  {
+                      "id":  "tt0216621",
+                      "name":  "A Christmas Carol",
+                      "imdbRating":  7.2,
+                      "releaseInfo":  "1999",
+                      "type":  "movie",
+                      "description":  "Classic Christmas pick.",
+                      "genre":  "Classic"
+                  },
+                  {
+                      "id":  "tt0085933",
+                      "name":  "Merry Christmas Mr. Lawrence",
+                      "imdbRating":  8,
+                      "releaseInfo":  "1983",
+                      "type":  "movie",
+                      "description":  "Classic Christmas pick.",
+                      "genre":  "Classic"
+                  },
+                  {
+                      "id":  "tt0158530",
+                      "name":  "Merry Christmas... Happy New Year",
+                      "imdbRating":  7,
+                      "releaseInfo":  "1989",
+                      "type":  "movie",
+                      "description":  "Classic Christmas pick.",
+                      "genre":  "Classic"
+                  },
+                  {
+                      "id":  "tt11766316",
+                      "name":  "White Christmas",
+                      "imdbRating":  7.5,
+                      "releaseInfo":  "1995",
+                      "type":  "movie",
+                      "description":  "Classic Christmas pick.",
+                      "genre":  "Classic"
+                  },
+                  {
+                      "id":  "tt0068708",
+                      "name":  "Home for the Holidays",
+                      "imdbRating":  7.2,
+                      "releaseInfo":  "1972",
+                      "type":  "movie",
+                      "description":  "Classic Christmas pick.",
+                      "genre":  "Classic"
+                  },
+                  {
+                      "id":  "tt0079133",
+                      "name":  "The Family Man",
+                      "imdbRating":  7,
+                      "releaseInfo":  "1979",
+                      "type":  "movie",
+                      "description":  "Classic Christmas pick.",
+                      "genre":  "Classic"
+                  },
+                  {
+                      "id":  "tt0219275",
+                      "name":  "Return of the Family Man",
+                      "imdbRating":  7.2,
+                      "releaseInfo":  "1989",
+                      "type":  "movie",
+                      "description":  "Classic Christmas pick.",
+                      "genre":  "Classic"
+                  },
+                  {
+                      "id":  "tt0093974",
+                      "name":  "Silent Night, Deadly Night Part 2",
+                      "imdbRating":  7,
+                      "releaseInfo":  "1987",
+                      "type":  "movie",
+                      "description":  "Classic Christmas pick.",
+                      "genre":  "Classic"
+                  },
+                  {
+                      "id":  "tt0053241",
+                      "name":  "Santa Claus",
+                      "imdbRating":  7.6,
+                      "releaseInfo":  "1959",
+                      "type":  "movie",
+                      "description":  "Classic Christmas pick.",
+                      "genre":  "Classic"
+                  },
+                  {
+                      "id":  "tt0089961",
+                      "name":  "Santa Claus",
+                      "imdbRating":  7.8,
+                      "releaseInfo":  "1985",
+                      "type":  "movie",
+                      "description":  "Classic Christmas pick.",
+                      "genre":  "Classic"
+                  },
+                  {
+                      "id":  "tt0029992",
+                      "name":  "A Christmas Carol",
+                      "imdbRating":  7,
+                      "releaseInfo":  "1938",
+                      "type":  "movie",
+                      "description":  "Classic Christmas pick.",
+                      "genre":  "Classic"
+                  },
+                  {
+                      "id":  "tt0203189",
+                      "name":  "W*A*L*T*E*R",
+                      "imdbRating":  7,
+                      "releaseInfo":  "1984",
+                      "type":  "movie",
+                      "description":  "Classic Christmas pick.",
+                      "genre":  "Classic"
                   },
                   {
                       "id":  "tt0099785",
-                      "type":  "movie",
                       "name":  "Home Alone",
+                      "imdbRating":  6.3,
                       "releaseInfo":  "1990",
+                      "type":  "movie",
                       "description":  "Family Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0099785/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0099785/img"
+                      "genre":  "Family"
                   },
                   {
                       "id":  "tt0104431",
-                      "type":  "movie",
                       "name":  "Home Alone 2: Lost in New York",
+                      "imdbRating":  5.5,
                       "releaseInfo":  "1992",
+                      "type":  "movie",
                       "description":  "Family Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0104431/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0104431/img"
+                      "genre":  "Family"
+                  },
+                  {
+                      "id":  "tt0119303",
+                      "name":  "Home Alone 3",
+                      "imdbRating":  6.2,
+                      "releaseInfo":  "1997",
+                      "type":  "movie",
+                      "description":  "Family Christmas pick.",
+                      "genre":  "Family"
+                  },
+                  {
+                      "id":  "tt0329200",
+                      "name":  "Home Alone 4: Taking Back the House",
+                      "imdbRating":  6.1,
+                      "releaseInfo":  "2002",
+                      "type":  "movie",
+                      "description":  "Family Christmas pick.",
+                      "genre":  "Family"
+                  },
+                  {
+                      "id":  "tt11012066",
+                      "name":  "Home Sweet Home Alone",
+                      "imdbRating":  6.2,
+                      "releaseInfo":  "2021",
+                      "type":  "movie",
+                      "description":  "Family Christmas pick.",
+                      "genre":  "Family"
+                  },
+                  {
+                      "id":  "tt2308733",
+                      "name":  "Home Alone: The Holiday Heist",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2012",
+                      "type":  "movie",
+                      "description":  "Family Christmas pick.",
+                      "genre":  "Family"
                   },
                   {
                       "id":  "tt0170016",
-                      "type":  "movie",
                       "name":  "How the Grinch Stole Christmas",
+                      "imdbRating":  6.5,
                       "releaseInfo":  "2000",
+                      "type":  "movie",
                       "description":  "Family Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0170016/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0170016/img"
+                      "genre":  "Family"
                   },
                   {
                       "id":  "tt0111070",
-                      "type":  "movie",
                       "name":  "The Santa Clause",
+                      "imdbRating":  7.3,
                       "releaseInfo":  "1994",
+                      "type":  "movie",
                       "description":  "Family Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0111070/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0111070/img"
+                      "genre":  "Family"
                   },
                   {
                       "id":  "tt0304669",
-                      "type":  "movie",
                       "name":  "The Santa Clause 2",
+                      "imdbRating":  6.5,
                       "releaseInfo":  "2002",
+                      "type":  "movie",
                       "description":  "Family Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0304669/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0304669/img"
+                      "genre":  "Family"
                   },
                   {
                       "id":  "tt0452681",
-                      "type":  "movie",
                       "name":  "The Santa Clause 3: The Escape Clause",
+                      "imdbRating":  6.5,
                       "releaseInfo":  "2006",
+                      "type":  "movie",
                       "description":  "Family Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0452681/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0452681/img"
+                      "genre":  "Family"
                   },
                   {
                       "id":  "tt0104940",
-                      "type":  "movie",
                       "name":  "The Muppet Christmas Carol",
+                      "imdbRating":  7.4,
                       "releaseInfo":  "1992",
+                      "type":  "movie",
                       "description":  "Family Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0104940/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0104940/img"
+                      "genre":  "Family"
+                  },
+                  {
+                      "id":  "tt0296057",
+                      "name":  "The Little Drummer Boy",
+                      "imdbRating":  7,
+                      "releaseInfo":  "2001",
+                      "type":  "movie",
+                      "description":  "Family Christmas pick.",
+                      "genre":  "Family"
                   },
                   {
                       "id":  "tt0319343",
-                      "type":  "movie",
                       "name":  "Elf",
+                      "imdbRating":  6.9,
                       "releaseInfo":  "2003",
+                      "type":  "movie",
                       "description":  "Comedy Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0319343/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0319343/img"
+                      "genre":  "Comedy"
                   },
                   {
                       "id":  "tt0095016",
-                      "type":  "movie",
                       "name":  "Die Hard",
+                      "imdbRating":  8.2,
                       "releaseInfo":  "1988",
+                      "type":  "movie",
                       "description":  "Comedy Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0095016/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0095016/img"
+                      "genre":  "Comedy"
                   },
                   {
                       "id":  "tt0085334",
-                      "type":  "movie",
                       "name":  "A Christmas Story",
+                      "imdbRating":  6.4,
                       "releaseInfo":  "1983",
+                      "type":  "movie",
                       "description":  "Comedy Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0085334/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0085334/img"
+                      "genre":  "Comedy"
                   },
                   {
                       "id":  "tt0097958",
-                      "type":  "movie",
                       "name":  "National Lampoon\u0027s Christmas Vacation",
+                      "imdbRating":  7.9,
                       "releaseInfo":  "1989",
+                      "type":  "movie",
                       "description":  "Comedy Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0097958/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0097958/img"
+                      "genre":  "Comedy"
                   },
                   {
                       "id":  "tt0096061",
-                      "type":  "movie",
                       "name":  "Scrooged",
+                      "imdbRating":  8.1,
                       "releaseInfo":  "1988",
+                      "type":  "movie",
                       "description":  "Comedy Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0096061/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0096061/img"
+                      "genre":  "Comedy"
                   },
                   {
                       "id":  "tt0116705",
-                      "type":  "movie",
                       "name":  "Jingle All the Way",
+                      "imdbRating":  7.6,
                       "releaseInfo":  "1996",
+                      "type":  "movie",
                       "description":  "Comedy Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0116705/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0116705/img"
+                      "genre":  "Comedy"
                   },
                   {
                       "id":  "tt0388419",
-                      "type":  "movie",
                       "name":  "Christmas with the Kranks",
+                      "imdbRating":  7.3,
                       "releaseInfo":  "2004",
+                      "type":  "movie",
                       "description":  "Comedy Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0388419/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0388419/img"
+                      "genre":  "Comedy"
                   },
                   {
                       "id":  "tt0369436",
-                      "type":  "movie",
                       "name":  "Four Christmases",
+                      "imdbRating":  6.4,
                       "releaseInfo":  "2008",
+                      "type":  "movie",
                       "description":  "Comedy Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0369436/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0369436/img"
+                      "genre":  "Comedy"
                   },
                   {
                       "id":  "tt0486583",
-                      "type":  "movie",
                       "name":  "Fred Claus",
+                      "imdbRating":  6.7,
                       "releaseInfo":  "2007",
+                      "type":  "movie",
                       "description":  "Comedy Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0486583/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0486583/img"
+                      "genre":  "Comedy"
                   },
                   {
                       "id":  "tt0790604",
-                      "type":  "movie",
                       "name":  "Deck the Halls",
+                      "imdbRating":  6.6,
                       "releaseInfo":  "2006",
+                      "type":  "movie",
                       "description":  "Comedy Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0790604/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0790604/img"
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0200245",
+                      "name":  "Christmas Vacation 2000",
+                      "imdbRating":  6.2,
+                      "releaseInfo":  "1999",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0367623",
+                      "name":  "Christmas Vacation 2: Cousin Eddie\u0027s Island Adventure",
+                      "imdbRating":  5.8,
+                      "releaseInfo":  "2003",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt17220704",
+                      "name":  "A Christmas Story Christmas",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2022",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt29010529",
+                      "name":  "Stargate: A Christmas Story",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2025",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0483361",
+                      "name":  "Deck the Halls",
+                      "imdbRating":  6.2,
+                      "releaseInfo":  "2005",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt1942839",
+                      "name":  "Deck the Halls",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2011",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt1015978",
+                      "name":  "Deck the Halls",
+                      "imdbRating":  6,
+                      "releaseInfo":  "1994",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt34355959",
+                      "name":  "Deck the Halls on Cherry Lane",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2024",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0450827",
+                      "name":  "A Christmas Tale",
+                      "imdbRating":  6.5,
+                      "releaseInfo":  "2005",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt7642558",
+                      "name":  "Four Christmases and a Wedding",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2017",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0993789",
+                      "name":  "A Christmas Tale",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2008",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt14163772",
+                      "name":  "A Christmas Tale",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2021",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0496411",
+                      "name":  "A Merry Little Christmas",
+                      "imdbRating":  6.3,
+                      "releaseInfo":  "2006",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt10414736",
+                      "name":  "A Merry Little Christmas",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2018",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt10433222",
+                      "name":  "A Merry Christmas Match",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2019",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0295473",
+                      "name":  "Merry Christmas",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2001",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt15392282",
+                      "name":  "Merry Christmas",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2024",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt19499670",
+                      "name":  "Merry Christmas Aubrey Flint",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2026",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt37263154",
+                      "name":  "Merry Christmas, Ted Cooper!",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2025",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt14298896",
+                      "name":  "Operation White Christmas",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2023",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt9274824",
+                      "name":  "A Snow White Christmas",
+                      "imdbRating":  6.5,
+                      "releaseInfo":  "2018",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0241966",
+                      "name":  "A Snow White Christmas",
+                      "imdbRating":  7,
+                      "releaseInfo":  "1980",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt3688406",
+                      "name":  "A Christmas Horror Story",
+                      "imdbRating":  6.2,
+                      "releaseInfo":  "2015",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt13103340",
+                      "name":  "Father Christmas Is Back",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2021",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt8022676",
+                      "name":  "Marrying Father Christmas",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2018",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt6958760",
+                      "name":  "Engaging Father Christmas",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2017",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt6245488",
+                      "name":  "Finding Father Christmas",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2016",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt39255626",
+                      "name":  "Finding Father Christmas",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2025",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0211508",
+                      "name":  "Meet Me in St. Louis",
+                      "imdbRating":  7,
+                      "releaseInfo":  "1959",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0250584",
+                      "name":  "Meet Me in St. Louis",
+                      "imdbRating":  7.5,
+                      "releaseInfo":  "1966",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0131333",
+                      "name":  "It Happened on the 36 Candles",
+                      "imdbRating":  7.5,
+                      "releaseInfo":  "1957",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0109524",
+                      "name":  "It\u0027s a Wonderful Life",
+                      "imdbRating":  7.9,
+                      "releaseInfo":  "1994",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0934964",
+                      "name":  "It\u0027s a Wonderful Life",
+                      "imdbRating":  7.5,
+                      "releaseInfo":  "2007",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt39197235",
+                      "name":  "It\u0027s a Wonderful Life",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2025",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt38353730",
+                      "name":  "A Keller Christmas Vacation",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2025",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt22168286",
+                      "name":  "Amityville Christmas Vacation",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2022",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt27446495",
+                      "name":  "Your Christmas or Mine 2",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2023",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt15010346",
+                      "name":  "Christmas on 5th Avenue",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2021",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt9101692",
+                      "name":  "Christmas Around the Corner",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2018",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt13381368",
+                      "name":  "Christmas with the Darlings",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2020",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt17542540",
+                      "name":  "Christmas with the Campbells",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2022",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt27373349",
+                      "name":  "Christmas with the Knightlys",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2023",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt32730893",
+                      "name":  "Christmas with the Singhs",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2024",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt14096946",
+                      "name":  "The Creeps of Christmas",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2025",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt34368845",
+                      "name":  "Ellie and the Christmas Creep",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2025",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt28527613",
+                      "name":  "Elf Me",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2023",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt33995939",
+                      "name":  "Sleigh",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2025",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0387301",
+                      "name":  "I Want a Dog for Christmas, Charlie Brown",
+                      "imdbRating":  6.5,
+                      "releaseInfo":  "2003",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt0305796",
+                      "name":  "The Making of \u0027A\u0027 Charlie Brown Christmas",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2001",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt4573516",
+                      "name":  "Sleight",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2016",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt6349282",
+                      "name":  "Sleigh Bells Ring",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2016",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
+                  },
+                  {
+                      "id":  "tt38948528",
+                      "name":  "Sleighed by the Spirits",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2025",
+                      "type":  "movie",
+                      "description":  "Comedy Christmas pick.",
+                      "genre":  "Comedy"
                   },
                   {
                       "id":  "tt0314331",
-                      "type":  "movie",
                       "name":  "Love Actually",
+                      "imdbRating":  8.1,
                       "releaseInfo":  "2003",
+                      "type":  "movie",
                       "description":  "Modern Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0314331/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0314331/img"
+                      "genre":  "Modern"
                   },
                   {
                       "id":  "tt0457939",
-                      "type":  "movie",
                       "name":  "The Holiday",
+                      "imdbRating":  6.9,
                       "releaseInfo":  "2006",
+                      "type":  "movie",
                       "description":  "Modern Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0457939/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0457939/img"
+                      "genre":  "Modern"
                   },
                   {
                       "id":  "tt0218967",
-                      "type":  "movie",
                       "name":  "The Family Man",
+                      "imdbRating":  7,
                       "releaseInfo":  "2000",
+                      "type":  "movie",
                       "description":  "Modern Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0218967/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0218967/img"
+                      "genre":  "Modern"
                   },
                   {
                       "id":  "tt0356680",
-                      "type":  "movie",
                       "name":  "The Family Stone",
+                      "imdbRating":  5.5,
                       "releaseInfo":  "2005",
+                      "type":  "movie",
                       "description":  "Modern Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0356680/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0356680/img"
+                      "genre":  "Modern"
                   },
                   {
                       "id":  "tt0113321",
-                      "type":  "movie",
                       "name":  "Home for the Holidays",
+                      "imdbRating":  6.7,
                       "releaseInfo":  "1995",
+                      "type":  "movie",
                       "description":  "Modern Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0113321/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0113321/img"
+                      "genre":  "Modern"
+                  },
+                  {
+                      "id":  "tt0475969",
+                      "name":  "Home for the Holidays",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2005",
+                      "type":  "movie",
+                      "description":  "Modern Christmas pick.",
+                      "genre":  "Modern"
+                  },
+                  {
+                      "id":  "tt7713204",
+                      "name":  "Home: For the Holidays",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2017",
+                      "type":  "movie",
+                      "description":  "Modern Christmas pick.",
+                      "genre":  "Modern"
+                  },
+                  {
+                      "id":  "tt18396434",
+                      "name":  "A Home for the Holidays",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2023",
+                      "type":  "movie",
+                      "description":  "Modern Christmas pick.",
+                      "genre":  "Modern"
+                  },
+                  {
+                      "id":  "tt0484801",
+                      "name":  "The Family Man",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2006",
+                      "type":  "movie",
+                      "description":  "Modern Christmas pick.",
+                      "genre":  "Modern"
+                  },
+                  {
+                      "id":  "tt0331243",
+                      "name":  "The Family Mancuso",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2001",
+                      "type":  "movie",
+                      "description":  "Modern Christmas pick.",
+                      "genre":  "Modern"
+                  },
+                  {
+                      "id":  "tt31199966",
+                      "name":  "The Holiday Club",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2024",
+                      "type":  "movie",
+                      "description":  "Modern Christmas pick.",
+                      "genre":  "Modern"
+                  },
+                  {
+                      "id":  "tt8226610",
+                      "name":  "The Million Pound Holiday Club",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2018",
+                      "type":  "movie",
+                      "description":  "Modern Christmas pick.",
+                      "genre":  "Modern"
+                  },
+                  {
+                      "id":  "tt8262802",
+                      "name":  "The Holiday Calendar",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2018",
+                      "type":  "movie",
+                      "description":  "Modern Christmas pick.",
+                      "genre":  "Modern"
                   },
                   {
                       "id":  "tt0107688",
-                      "type":  "movie",
                       "name":  "The Nightmare Before Christmas",
+                      "imdbRating":  6.8,
                       "releaseInfo":  "1993",
+                      "type":  "movie",
                       "description":  "Animated Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0107688/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0107688/img"
+                      "genre":  "Animated"
                   },
                   {
                       "id":  "tt0338348",
-                      "type":  "movie",
                       "name":  "The Polar Express",
+                      "imdbRating":  7.7,
                       "releaseInfo":  "2004",
+                      "type":  "movie",
                       "description":  "Animated Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0338348/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0338348/img"
+                      "genre":  "Animated"
                   },
                   {
                       "id":  "tt1067106",
-                      "type":  "movie",
                       "name":  "A Christmas Carol",
+                      "imdbRating":  7.9,
                       "releaseInfo":  "2009",
+                      "type":  "movie",
                       "description":  "Animated Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt1067106/img",
-                      "background":  "https://live.metahub.space/background/medium/tt1067106/img"
+                      "genre":  "Animated"
                   },
                   {
                       "id":  "tt1446192",
-                      "type":  "movie",
                       "name":  "Rise of the Guardians",
+                      "imdbRating":  6.8,
                       "releaseInfo":  "2012",
+                      "type":  "movie",
                       "description":  "Animated Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt1446192/img",
-                      "background":  "https://live.metahub.space/background/medium/tt1446192/img"
+                      "genre":  "Animated"
                   },
                   {
                       "id":  "tt4729430",
-                      "type":  "movie",
                       "name":  "Klaus",
+                      "imdbRating":  8.3,
                       "releaseInfo":  "2019",
+                      "type":  "movie",
                       "description":  "Animated Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt4729430/img",
-                      "background":  "https://live.metahub.space/background/medium/tt4729430/img"
+                      "genre":  "Animated"
                   },
                   {
                       "id":  "tt0059026",
-                      "type":  "movie",
                       "name":  "A Charlie Brown Christmas",
+                      "imdbRating":  7.4,
                       "releaseInfo":  "1965",
+                      "type":  "movie",
                       "description":  "Animated Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0059026/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0059026/img"
+                      "genre":  "Animated"
                   },
                   {
                       "id":  "tt0058536",
-                      "type":  "movie",
                       "name":  "Rudolph the Red-Nosed Reindeer",
+                      "imdbRating":  6.7,
                       "releaseInfo":  "1964",
+                      "type":  "movie",
                       "description":  "Animated Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0058536/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0058536/img"
+                      "genre":  "Animated"
                   },
                   {
                       "id":  "tt0064349",
-                      "type":  "movie",
                       "name":  "Frosty the Snowman",
+                      "imdbRating":  7.5,
                       "releaseInfo":  "1969",
+                      "type":  "movie",
                       "description":  "Animated Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0064349/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0064349/img"
+                      "genre":  "Animated"
                   },
                   {
                       "id":  "tt0066327",
-                      "type":  "movie",
                       "name":  "Santa Claus Is Comin\u0027 to Town",
+                      "imdbRating":  7.2,
                       "releaseInfo":  "1970",
+                      "type":  "movie",
                       "description":  "Animated Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0066327/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0066327/img"
+                      "genre":  "Animated"
                   },
                   {
                       "id":  "tt0063230",
-                      "type":  "movie",
                       "name":  "The Little Drummer Boy",
+                      "imdbRating":  7.3,
                       "releaseInfo":  "1968",
+                      "type":  "movie",
                       "description":  "Animated Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0063230/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0063230/img"
+                      "genre":  "Animated"
                   },
                   {
                       "id":  "tt0060345",
-                      "type":  "movie",
                       "name":  "How the Grinch Stole Christmas!",
+                      "imdbRating":  7.7,
                       "releaseInfo":  "1966",
+                      "type":  "movie",
                       "description":  "Animated Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0060345/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0060345/img"
+                      "genre":  "Animated"
+                  },
+                  {
+                      "id":  "tt0137201",
+                      "name":  "Rudolph the Red-Nosed Reindeer: The Movie",
+                      "imdbRating":  6.5,
+                      "releaseInfo":  "1998",
+                      "type":  "movie",
+                      "description":  "Animated Christmas pick.",
+                      "genre":  "Animated"
+                  },
+                  {
+                      "id":  "tt0073640",
+                      "name":  "Rudolph\u0027s Shiny New Year",
+                      "imdbRating":  6.5,
+                      "releaseInfo":  "1976",
+                      "type":  "movie",
+                      "description":  "Animated Christmas pick.",
+                      "genre":  "Animated"
+                  },
+                  {
+                      "id":  "tt0079828",
+                      "name":  "Rudolph and Frosty\u0027s Christmas in July",
+                      "imdbRating":  6.5,
+                      "releaseInfo":  "1979",
+                      "type":  "movie",
+                      "description":  "Animated Christmas pick.",
+                      "genre":  "Animated"
+                  },
+                  {
+                      "id":  "tt1430607",
+                      "name":  "Arthur Christmas",
+                      "imdbRating":  6.5,
+                      "releaseInfo":  "2011",
+                      "type":  "movie",
+                      "description":  "Animated Christmas pick.",
+                      "genre":  "Animated"
+                  },
+                  {
+                      "id":  "tt13912120",
+                      "name":  "VeggieTales: The Little Drummer Boy!",
+                      "imdbRating":  6.5,
+                      "releaseInfo":  "2012",
+                      "type":  "movie",
+                      "description":  "Animated Christmas pick.",
+                      "genre":  "Animated"
+                  },
+                  {
+                      "id":  "tt15202190",
+                      "name":  "Fun DMC Presents: The Little Drummer Boy",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2020",
+                      "type":  "movie",
+                      "description":  "Animated Christmas pick.",
+                      "genre":  "Animated"
+                  },
+                  {
+                      "id":  "tt12628992",
+                      "name":  "Frosty the Snowman",
+                      "imdbRating":  6.5,
+                      "releaseInfo":  "2009",
+                      "type":  "movie",
+                      "description":  "Animated Christmas pick.",
+                      "genre":  "Animated"
                   },
                   {
                       "id":  "tt0307987",
-                      "type":  "movie",
                       "name":  "Bad Santa",
+                      "imdbRating":  6.9,
                       "releaseInfo":  "2003",
-                      "description":  "Dark/offbeat Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0307987/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0307987/img"
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
                   },
                   {
                       "id":  "tt0087363",
-                      "type":  "movie",
                       "name":  "Gremlins",
+                      "imdbRating":  7.6,
                       "releaseInfo":  "1984",
-                      "description":  "Dark/offbeat Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0087363/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0087363/img"
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
                   },
                   {
                       "id":  "tt0780536",
-                      "type":  "movie",
                       "name":  "In Bruges",
+                      "imdbRating":  7.3,
                       "releaseInfo":  "2008",
-                      "description":  "Dark/offbeat Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0780536/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0780536/img"
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
                   },
                   {
                       "id":  "tt0175880",
-                      "type":  "movie",
                       "name":  "Magnolia",
+                      "imdbRating":  6.8,
                       "releaseInfo":  "1999",
-                      "description":  "Dark/offbeat Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0175880/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0175880/img"
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
                   },
                   {
                       "id":  "tt0071222",
-                      "type":  "movie",
                       "name":  "Black Christmas",
+                      "imdbRating":  7.6,
                       "releaseInfo":  "1974",
-                      "description":  "Dark/offbeat Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0071222/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0071222/img"
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
                   },
                   {
                       "id":  "tt0088117",
-                      "type":  "movie",
                       "name":  "Silent Night, Deadly Night",
+                      "imdbRating":  7.3,
                       "releaseInfo":  "1984",
-                      "description":  "Dark/offbeat Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0088117/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0088117/img"
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
                   },
                   {
                       "id":  "tt0081793",
-                      "type":  "movie",
                       "name":  "Christmas Evil",
+                      "imdbRating":  6.6,
                       "releaseInfo":  "1980",
-                      "description":  "Dark/offbeat Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt0081793/img",
-                      "background":  "https://live.metahub.space/background/medium/tt0081793/img"
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
                   },
                   {
                       "id":  "tt3850590",
-                      "type":  "movie",
                       "name":  "Krampus",
+                      "imdbRating":  6.8,
                       "releaseInfo":  "2015",
-                      "description":  "Dark/offbeat Christmas pick.",
-                      "poster":  "https://live.metahub.space/poster/medium/tt3850590/img",
-                      "background":  "https://live.metahub.space/background/medium/tt3850590/img"
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt0454082",
+                      "name":  "Black Christmas",
+                      "imdbRating":  6.3,
+                      "releaseInfo":  "2006",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt10481868",
+                      "name":  "Black Christmas",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2019",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt15294458",
+                      "name":  "Black Christmas",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2021",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt0364998",
+                      "name":  "Black Christmas",
+                      "imdbRating":  6.5,
+                      "releaseInfo":  "1977",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt2347497",
+                      "name":  "Silent Night",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2012",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt2562132",
+                      "name":  "Silent Night",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2012",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt11628854",
+                      "name":  "Silent Night",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2021",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt15799866",
+                      "name":  "Silent Night",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2023",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt34508974",
+                      "name":  "Silent Night, Deadly Night",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2025",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt6417734",
+                      "name":  "Silent Night, Deadly Night 6 Santa\u0027s Watching",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2010",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt9173160",
+                      "name":  "Slay Bells Ring Again: The Story of Silent Night, Deadly Night 2",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2018",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt4820312",
+                      "name":  "Krampus: The Reckoning",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2015",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt5714322",
+                      "name":  "Krampus Unleashed",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2016",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt37750852",
+                      "name":  "Krampus in Space",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2026",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt2578608",
+                      "name":  "Krampus: The Christmas Devil",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2013",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt3527772",
+                      "name":  "Krampus: The Devil Returns",
+                      "imdbRating":  5.5,
+                      "releaseInfo":  "2016",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt4572700",
+                      "name":  "Mother Krampus 2",
+                      "imdbRating":  6,
+                      "releaseInfo":  "2018",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt1798603",
+                      "name":  "Bad Santa 2",
+                      "imdbRating":  6.1,
+                      "releaseInfo":  "2016",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
+                  },
+                  {
+                      "id":  "tt16995302",
+                      "name":  "The Man with the Bag",
+                      "imdbRating":  6.5,
+                      "releaseInfo":  "2026",
+                      "type":  "movie",
+                      "description":  "Dark Christmas pick.",
+                      "genre":  "Dark"
                   }
               ]
 }

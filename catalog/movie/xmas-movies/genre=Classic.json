@@ -5,6 +5,7 @@
                       "type":  "movie",
                       "name":  "It\u0027s a Wonderful Life",
                       "releaseInfo":  "1946",
+                      "imdbRating":  9.1,
                       "description":  "Classic Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0038650/img",
                       "background":  "https://live.metahub.space/background/medium/tt0038650/img"
@@ -14,6 +15,7 @@
                       "type":  "movie",
                       "name":  "Miracle on 34th Street",
                       "releaseInfo":  "1947",
+                      "imdbRating":  8,
                       "description":  "Classic Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0039628/img",
                       "background":  "https://live.metahub.space/background/medium/tt0039628/img"
@@ -23,6 +25,7 @@
                       "type":  "movie",
                       "name":  "Miracle on 34th Street",
                       "releaseInfo":  "1994",
+                      "imdbRating":  7.5,
                       "description":  "Classic Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0110527/img",
                       "background":  "https://live.metahub.space/background/medium/tt0110527/img"
@@ -32,6 +35,7 @@
                       "type":  "movie",
                       "name":  "The Bishop\u0027s Wife",
                       "releaseInfo":  "1947",
+                      "imdbRating":  7.4,
                       "description":  "Classic Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0039190/img",
                       "background":  "https://live.metahub.space/background/medium/tt0039190/img"
@@ -41,6 +45,7 @@
                       "type":  "movie",
                       "name":  "The Shop Around the Corner",
                       "releaseInfo":  "1940",
+                      "imdbRating":  7.2,
                       "description":  "Classic Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0033045/img",
                       "background":  "https://live.metahub.space/background/medium/tt0033045/img"
@@ -50,6 +55,7 @@
                       "type":  "movie",
                       "name":  "Christmas in Connecticut",
                       "releaseInfo":  "1945",
+                      "imdbRating":  7.6,
                       "description":  "Classic Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0037595/img",
                       "background":  "https://live.metahub.space/background/medium/tt0037595/img"
@@ -59,6 +65,7 @@
                       "type":  "movie",
                       "name":  "Holiday Inn",
                       "releaseInfo":  "1942",
+                      "imdbRating":  7.4,
                       "description":  "Classic Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0034862/img",
                       "background":  "https://live.metahub.space/background/medium/tt0034862/img"
@@ -68,6 +75,7 @@
                       "type":  "movie",
                       "name":  "White Christmas",
                       "releaseInfo":  "1954",
+                      "imdbRating":  8,
                       "description":  "Classic Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0047673/img",
                       "background":  "https://live.metahub.space/background/medium/tt0047673/img"
@@ -77,6 +85,7 @@
                       "type":  "movie",
                       "name":  "Meet Me in St. Louis",
                       "releaseInfo":  "1944",
+                      "imdbRating":  8.6,
                       "description":  "Classic Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0037059/img",
                       "background":  "https://live.metahub.space/background/medium/tt0037059/img"
@@ -86,6 +95,7 @@
                       "type":  "movie",
                       "name":  "The Night of the Hunter",
                       "releaseInfo":  "1955",
+                      "imdbRating":  8.4,
                       "description":  "Classic Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0048424/img",
                       "background":  "https://live.metahub.space/background/medium/tt0048424/img"
@@ -95,6 +105,7 @@
                       "type":  "movie",
                       "name":  "It Happened on Fifth Avenue",
                       "releaseInfo":  "1947",
+                      "imdbRating":  8,
                       "description":  "Classic Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0039502/img",
                       "background":  "https://live.metahub.space/background/medium/tt0039502/img"
@@ -104,6 +115,7 @@
                       "type":  "movie",
                       "name":  "Scrooge",
                       "releaseInfo":  "1970",
+                      "imdbRating":  7.9,
                       "description":  "Classic Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0066344/img",
                       "background":  "https://live.metahub.space/background/medium/tt0066344/img"
@@ -113,9 +125,140 @@
                       "type":  "movie",
                       "name":  "A Christmas Carol",
                       "releaseInfo":  "1984",
+                      "imdbRating":  8.1,
                       "description":  "Classic Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0087056/img",
                       "background":  "https://live.metahub.space/background/medium/tt0087056/img"
+                  },
+                  {
+                      "id":  "tt0044008",
+                      "type":  "movie",
+                      "name":  "A Christmas Carol",
+                      "releaseInfo":  "1951",
+                      "imdbRating":  8,
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0044008/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0044008/img"
+                  },
+                  {
+                      "id":  "tt0216621",
+                      "type":  "movie",
+                      "name":  "A Christmas Carol",
+                      "releaseInfo":  "1999",
+                      "imdbRating":  7.2,
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0216621/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0216621/img"
+                  },
+                  {
+                      "id":  "tt0085933",
+                      "type":  "movie",
+                      "name":  "Merry Christmas Mr. Lawrence",
+                      "releaseInfo":  "1983",
+                      "imdbRating":  8,
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0085933/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0085933/img"
+                  },
+                  {
+                      "id":  "tt0158530",
+                      "type":  "movie",
+                      "name":  "Merry Christmas... Happy New Year",
+                      "releaseInfo":  "1989",
+                      "imdbRating":  7,
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0158530/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0158530/img"
+                  },
+                  {
+                      "id":  "tt11766316",
+                      "type":  "movie",
+                      "name":  "White Christmas",
+                      "releaseInfo":  "1995",
+                      "imdbRating":  7.5,
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt11766316/img",
+                      "background":  "https://live.metahub.space/background/medium/tt11766316/img"
+                  },
+                  {
+                      "id":  "tt0068708",
+                      "type":  "movie",
+                      "name":  "Home for the Holidays",
+                      "releaseInfo":  "1972",
+                      "imdbRating":  7.2,
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0068708/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0068708/img"
+                  },
+                  {
+                      "id":  "tt0079133",
+                      "type":  "movie",
+                      "name":  "The Family Man",
+                      "releaseInfo":  "1979",
+                      "imdbRating":  7,
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0079133/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0079133/img"
+                  },
+                  {
+                      "id":  "tt0219275",
+                      "type":  "movie",
+                      "name":  "Return of the Family Man",
+                      "releaseInfo":  "1989",
+                      "imdbRating":  7.2,
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0219275/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0219275/img"
+                  },
+                  {
+                      "id":  "tt0093974",
+                      "type":  "movie",
+                      "name":  "Silent Night, Deadly Night Part 2",
+                      "releaseInfo":  "1987",
+                      "imdbRating":  7,
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0093974/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0093974/img"
+                  },
+                  {
+                      "id":  "tt0053241",
+                      "type":  "movie",
+                      "name":  "Santa Claus",
+                      "releaseInfo":  "1959",
+                      "imdbRating":  7.6,
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0053241/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0053241/img"
+                  },
+                  {
+                      "id":  "tt0089961",
+                      "type":  "movie",
+                      "name":  "Santa Claus",
+                      "releaseInfo":  "1985",
+                      "imdbRating":  7.8,
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0089961/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0089961/img"
+                  },
+                  {
+                      "id":  "tt0029992",
+                      "type":  "movie",
+                      "name":  "A Christmas Carol",
+                      "releaseInfo":  "1938",
+                      "imdbRating":  7,
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0029992/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0029992/img"
+                  },
+                  {
+                      "id":  "tt0203189",
+                      "type":  "movie",
+                      "name":  "W*A*L*T*E*R",
+                      "releaseInfo":  "1984",
+                      "imdbRating":  7,
+                      "description":  "Classic Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0203189/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0203189/img"
                   }
               ]
 }

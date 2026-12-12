@@ -1,5 +1,274 @@
 {
     "metas":  [
-
+                  {
+                      "id":  "tt0307987",
+                      "type":  "movie",
+                      "name":  "Bad Santa",
+                      "releaseInfo":  "2003",
+                      "imdbRating":  6.9,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0307987/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0307987/img"
+                  },
+                  {
+                      "id":  "tt0087363",
+                      "type":  "movie",
+                      "name":  "Gremlins",
+                      "releaseInfo":  "1984",
+                      "imdbRating":  7.6,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0087363/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0087363/img"
+                  },
+                  {
+                      "id":  "tt0780536",
+                      "type":  "movie",
+                      "name":  "In Bruges",
+                      "releaseInfo":  "2008",
+                      "imdbRating":  7.3,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0780536/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0780536/img"
+                  },
+                  {
+                      "id":  "tt0175880",
+                      "type":  "movie",
+                      "name":  "Magnolia",
+                      "releaseInfo":  "1999",
+                      "imdbRating":  6.8,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0175880/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0175880/img"
+                  },
+                  {
+                      "id":  "tt0071222",
+                      "type":  "movie",
+                      "name":  "Black Christmas",
+                      "releaseInfo":  "1974",
+                      "imdbRating":  7.6,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0071222/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0071222/img"
+                  },
+                  {
+                      "id":  "tt0088117",
+                      "type":  "movie",
+                      "name":  "Silent Night, Deadly Night",
+                      "releaseInfo":  "1984",
+                      "imdbRating":  7.3,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0088117/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0088117/img"
+                  },
+                  {
+                      "id":  "tt0081793",
+                      "type":  "movie",
+                      "name":  "Christmas Evil",
+                      "releaseInfo":  "1980",
+                      "imdbRating":  6.6,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0081793/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0081793/img"
+                  },
+                  {
+                      "id":  "tt3850590",
+                      "type":  "movie",
+                      "name":  "Krampus",
+                      "releaseInfo":  "2015",
+                      "imdbRating":  6.8,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt3850590/img",
+                      "background":  "https://live.metahub.space/background/medium/tt3850590/img"
+                  },
+                  {
+                      "id":  "tt0454082",
+                      "type":  "movie",
+                      "name":  "Black Christmas",
+                      "releaseInfo":  "2006",
+                      "imdbRating":  6.3,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0454082/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0454082/img"
+                  },
+                  {
+                      "id":  "tt10481868",
+                      "type":  "movie",
+                      "name":  "Black Christmas",
+                      "releaseInfo":  "2019",
+                      "imdbRating":  6,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt10481868/img",
+                      "background":  "https://live.metahub.space/background/medium/tt10481868/img"
+                  },
+                  {
+                      "id":  "tt15294458",
+                      "type":  "movie",
+                      "name":  "Black Christmas",
+                      "releaseInfo":  "2021",
+                      "imdbRating":  6,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt15294458/img",
+                      "background":  "https://live.metahub.space/background/medium/tt15294458/img"
+                  },
+                  {
+                      "id":  "tt0364998",
+                      "type":  "movie",
+                      "name":  "Black Christmas",
+                      "releaseInfo":  "1977",
+                      "imdbRating":  6.5,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0364998/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0364998/img"
+                  },
+                  {
+                      "id":  "tt2347497",
+                      "type":  "movie",
+                      "name":  "Silent Night",
+                      "releaseInfo":  "2012",
+                      "imdbRating":  6,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt2347497/img",
+                      "background":  "https://live.metahub.space/background/medium/tt2347497/img"
+                  },
+                  {
+                      "id":  "tt2562132",
+                      "type":  "movie",
+                      "name":  "Silent Night",
+                      "releaseInfo":  "2012",
+                      "imdbRating":  6,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt2562132/img",
+                      "background":  "https://live.metahub.space/background/medium/tt2562132/img"
+                  },
+                  {
+                      "id":  "tt11628854",
+                      "type":  "movie",
+                      "name":  "Silent Night",
+                      "releaseInfo":  "2021",
+                      "imdbRating":  5.5,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt11628854/img",
+                      "background":  "https://live.metahub.space/background/medium/tt11628854/img"
+                  },
+                  {
+                      "id":  "tt15799866",
+                      "type":  "movie",
+                      "name":  "Silent Night",
+                      "releaseInfo":  "2023",
+                      "imdbRating":  5.5,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt15799866/img",
+                      "background":  "https://live.metahub.space/background/medium/tt15799866/img"
+                  },
+                  {
+                      "id":  "tt34508974",
+                      "type":  "movie",
+                      "name":  "Silent Night, Deadly Night",
+                      "releaseInfo":  "2025",
+                      "imdbRating":  6,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt34508974/img",
+                      "background":  "https://live.metahub.space/background/medium/tt34508974/img"
+                  },
+                  {
+                      "id":  "tt6417734",
+                      "type":  "movie",
+                      "name":  "Silent Night, Deadly Night 6 Santa\u0027s Watching",
+                      "releaseInfo":  "2010",
+                      "imdbRating":  5.5,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt6417734/img",
+                      "background":  "https://live.metahub.space/background/medium/tt6417734/img"
+                  },
+                  {
+                      "id":  "tt9173160",
+                      "type":  "movie",
+                      "name":  "Slay Bells Ring Again: The Story of Silent Night, Deadly Night 2",
+                      "releaseInfo":  "2018",
+                      "imdbRating":  5.5,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt9173160/img",
+                      "background":  "https://live.metahub.space/background/medium/tt9173160/img"
+                  },
+                  {
+                      "id":  "tt4820312",
+                      "type":  "movie",
+                      "name":  "Krampus: The Reckoning",
+                      "releaseInfo":  "2015",
+                      "imdbRating":  6,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt4820312/img",
+                      "background":  "https://live.metahub.space/background/medium/tt4820312/img"
+                  },
+                  {
+                      "id":  "tt5714322",
+                      "type":  "movie",
+                      "name":  "Krampus Unleashed",
+                      "releaseInfo":  "2016",
+                      "imdbRating":  5.5,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt5714322/img",
+                      "background":  "https://live.metahub.space/background/medium/tt5714322/img"
+                  },
+                  {
+                      "id":  "tt37750852",
+                      "type":  "movie",
+                      "name":  "Krampus in Space",
+                      "releaseInfo":  "2026",
+                      "imdbRating":  6,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt37750852/img",
+                      "background":  "https://live.metahub.space/background/medium/tt37750852/img"
+                  },
+                  {
+                      "id":  "tt2578608",
+                      "type":  "movie",
+                      "name":  "Krampus: The Christmas Devil",
+                      "releaseInfo":  "2013",
+                      "imdbRating":  6,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt2578608/img",
+                      "background":  "https://live.metahub.space/background/medium/tt2578608/img"
+                  },
+                  {
+                      "id":  "tt3527772",
+                      "type":  "movie",
+                      "name":  "Krampus: The Devil Returns",
+                      "releaseInfo":  "2016",
+                      "imdbRating":  5.5,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt3527772/img",
+                      "background":  "https://live.metahub.space/background/medium/tt3527772/img"
+                  },
+                  {
+                      "id":  "tt4572700",
+                      "type":  "movie",
+                      "name":  "Mother Krampus 2",
+                      "releaseInfo":  "2018",
+                      "imdbRating":  6,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt4572700/img",
+                      "background":  "https://live.metahub.space/background/medium/tt4572700/img"
+                  },
+                  {
+                      "id":  "tt1798603",
+                      "type":  "movie",
+                      "name":  "Bad Santa 2",
+                      "releaseInfo":  "2016",
+                      "imdbRating":  6.1,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt1798603/img",
+                      "background":  "https://live.metahub.space/background/medium/tt1798603/img"
+                  },
+                  {
+                      "id":  "tt16995302",
+                      "type":  "movie",
+                      "name":  "The Man with the Bag",
+                      "releaseInfo":  "2026",
+                      "imdbRating":  6.5,
+                      "description":  "Dark Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt16995302/img",
+                      "background":  "https://live.metahub.space/background/medium/tt16995302/img"
+                  }
               ]
 }

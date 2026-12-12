@@ -5,6 +5,7 @@
                       "type":  "movie",
                       "name":  "Love Actually",
                       "releaseInfo":  "2003",
+                      "imdbRating":  8.1,
                       "description":  "Modern Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0314331/img",
                       "background":  "https://live.metahub.space/background/medium/tt0314331/img"
@@ -14,6 +15,7 @@
                       "type":  "movie",
                       "name":  "The Holiday",
                       "releaseInfo":  "2006",
+                      "imdbRating":  6.9,
                       "description":  "Modern Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0457939/img",
                       "background":  "https://live.metahub.space/background/medium/tt0457939/img"
@@ -23,6 +25,7 @@
                       "type":  "movie",
                       "name":  "The Family Man",
                       "releaseInfo":  "2000",
+                      "imdbRating":  7,
                       "description":  "Modern Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0218967/img",
                       "background":  "https://live.metahub.space/background/medium/tt0218967/img"
@@ -32,6 +35,7 @@
                       "type":  "movie",
                       "name":  "The Family Stone",
                       "releaseInfo":  "2005",
+                      "imdbRating":  5.5,
                       "description":  "Modern Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0356680/img",
                       "background":  "https://live.metahub.space/background/medium/tt0356680/img"
@@ -41,9 +45,90 @@
                       "type":  "movie",
                       "name":  "Home for the Holidays",
                       "releaseInfo":  "1995",
+                      "imdbRating":  6.7,
                       "description":  "Modern Christmas pick.",
                       "poster":  "https://live.metahub.space/poster/medium/tt0113321/img",
                       "background":  "https://live.metahub.space/background/medium/tt0113321/img"
+                  },
+                  {
+                      "id":  "tt0475969",
+                      "type":  "movie",
+                      "name":  "Home for the Holidays",
+                      "releaseInfo":  "2005",
+                      "imdbRating":  6,
+                      "description":  "Modern Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0475969/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0475969/img"
+                  },
+                  {
+                      "id":  "tt7713204",
+                      "type":  "movie",
+                      "name":  "Home: For the Holidays",
+                      "releaseInfo":  "2017",
+                      "imdbRating":  6,
+                      "description":  "Modern Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt7713204/img",
+                      "background":  "https://live.metahub.space/background/medium/tt7713204/img"
+                  },
+                  {
+                      "id":  "tt18396434",
+                      "type":  "movie",
+                      "name":  "A Home for the Holidays",
+                      "releaseInfo":  "2023",
+                      "imdbRating":  5.5,
+                      "description":  "Modern Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt18396434/img",
+                      "background":  "https://live.metahub.space/background/medium/tt18396434/img"
+                  },
+                  {
+                      "id":  "tt0484801",
+                      "type":  "movie",
+                      "name":  "The Family Man",
+                      "releaseInfo":  "2006",
+                      "imdbRating":  6,
+                      "description":  "Modern Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0484801/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0484801/img"
+                  },
+                  {
+                      "id":  "tt0331243",
+                      "type":  "movie",
+                      "name":  "The Family Mancuso",
+                      "releaseInfo":  "2001",
+                      "imdbRating":  6,
+                      "description":  "Modern Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt0331243/img",
+                      "background":  "https://live.metahub.space/background/medium/tt0331243/img"
+                  },
+                  {
+                      "id":  "tt31199966",
+                      "type":  "movie",
+                      "name":  "The Holiday Club",
+                      "releaseInfo":  "2024",
+                      "imdbRating":  6,
+                      "description":  "Modern Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt31199966/img",
+                      "background":  "https://live.metahub.space/background/medium/tt31199966/img"
+                  },
+                  {
+                      "id":  "tt8226610",
+                      "type":  "movie",
+                      "name":  "The Million Pound Holiday Club",
+                      "releaseInfo":  "2018",
+                      "imdbRating":  6,
+                      "description":  "Modern Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt8226610/img",
+                      "background":  "https://live.metahub.space/background/medium/tt8226610/img"
+                  },
+                  {
+                      "id":  "tt8262802",
+                      "type":  "movie",
+                      "name":  "The Holiday Calendar",
+                      "releaseInfo":  "2018",
+                      "imdbRating":  6,
+                      "description":  "Modern Christmas pick.",
+                      "poster":  "https://live.metahub.space/poster/medium/tt8262802/img",
+                      "background":  "https://live.metahub.space/background/medium/tt8262802/img"
                   }
               ]
 }
